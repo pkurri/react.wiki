@@ -16,4 +16,5 @@ Web Portal as single page application
 
 https://bitmovin.com/bitmovin-used-reactredux-to-develop-new-dashboard/
 
-
+Architecture diagram of bitmovin:
+![](https://ox4zindgwb3p1qdp2lznn7zb-wpengine.netdna-ssl.com/wp-content/uploads/2017/09/bitmovin-dashboard-architecture.png)
