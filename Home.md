@@ -23,3 +23,6 @@ Portal dynamics:
 http://dynamicscrmcoe.com/building-react-js-based-portal-dynamics-365/
 
 ![](http://dynamicscrmcoe.com/wp-content/uploads/2017/09/architecture-blockchain-shopping-cart.png)
+
+canopytax
+https://canopytax.github.io/post/a-step-by-step-guide-to-single-spa/
