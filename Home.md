@@ -11,3 +11,9 @@ https://medium.com/@Scarysize/syncing-redux-stores-across-browser-tabs-fff04f975
 
 
 https://github.com/markerikson/redux-ecosystem-links/blob/master/store.md#synchronization
+
+Web Portal as single page application 
+
+https://bitmovin.com/bitmovin-used-reactredux-to-develop-new-dashboard/
+
+
